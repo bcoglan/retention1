@@ -1,0 +1,25 @@
+# Environment secrets
+.env
+
+# WordPress core (installed via Docker volume, not tracked)
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+license.txt
+readme.html
+index.php
+
+# Uploads
+uploads/
+
+# Third-party plugins (manage via plugins list, not source control)
+plugins/*/
+!plugins/retention-custom/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
